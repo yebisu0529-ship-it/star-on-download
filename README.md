@@ -1,12 +1,20 @@
-# star-on-download
+<h1 align="center">
+  <img src="assets/star-on-download.png" width="96" alt="">
+  <br>
+  star-on-download
+</h1>
 
-[English](#english)
+<p align="center">
+  Thank creators. Find their work again.
+</p>
 
-![作者に「ありがとう」。以前ダウンロードしたツールを、同じ星印を頼りに見つける利用者。](assets/star-on-download.png)
+<p align="center">
+  日本語 / <a href="#english">English</a>
+</p>
 
-AI に頼んでダウンロードしたツールやモデルの配布元に、Star や Like を付けるスキルです。**作者に「ありがとう」を伝えながら、自分があとで探すための目印を残せます。**
+AI に頼んでダウンロードしたツールやモデルの配布元に、Star や Like を付けるスキルです。作者へ感謝を伝えながら、あとで配布元を探し直すための目印を残せます。
 
-「前に入れたあのツール、どこだっけ？」と思ったら、たとえば [GitHub の Stars](https://github.com/stars) から探せます。スキルを入れる前のダウンロードも、[過去の依頼から候補を出して](#過去に頼んだ分の候補を出す)、残したいものを選べます。
+以前入れたツールを探すときは、[GitHub の Stars](https://github.com/stars) などからたどれます。スキル導入前のダウンロードも、[過去の依頼から候補を出して](#過去に頼んだ分の候補を出す)残したいものを選べます。
 
 ## 使い方と結果の例
 
