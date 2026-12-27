@@ -1,8 +1,4 @@
-<h1 align="center">
-  <img src="assets/star-on-download.png" width="96" alt="">
-  <br>
-  star-on-download
-</h1>
+<h1 align="center"><img src="assets/star-on-download.png" width="96" alt=""><br>star-on-download</h1>
 
 <p align="center">
   Thank creators. Find their work again.
