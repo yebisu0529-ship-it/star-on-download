@@ -2,7 +2,11 @@
 
 [English](#english)
 
-AI に頼んで入れたツールやモデルを、あとから見つけやすくするスキルです。導入やダウンロードが成功したら、GitHub の配布元に Star、Hugging Face や ModelScope の配布元に Like を付けます。[以前に頼んだもの](#過去に頼んだ分の候補を出す)も、一覧から選べます。
+![作者に「ありがとう」。以前ダウンロードしたツールを、同じ星印を頼りに見つける利用者。](assets/star-on-download.png)
+
+AI に頼んでダウンロードしたツールやモデルの配布元に、Star や Like を付けるスキルです。**作者に「ありがとう」を伝えながら、自分があとで探すための目印を残せます。**
+
+「前に入れたあのツール、どこだっけ？」と思ったら、たとえば [GitHub の Stars](https://github.com/stars) から探せます。スキルを入れる前のダウンロードも、[過去の依頼から候補を出して](#過去に頼んだ分の候補を出す)、残したいものを選べます。
 
 ## 使い方と結果の例
 
@@ -26,7 +30,8 @@ npx skills add yebisu0529-ship-it/star-on-download --skill star-on-download
 インストールだけではアカウント操作への同意になりません。使いたいサービスを選び、次のような一文を伝えて有効にします。
 
 ```text
-star-on-download を有効にします。対象は GitHub.com と Hugging Face です。私が直接依頼して導入・clone・ダウンロードに成功した配布元だけ、自分用のブックマークとして Star / Like してください。
+star-on-download を有効にして。私が頼んだ導入やダウンロードが成功したら、
+作者へのお礼と自分の目印に、GitHub では Star、Hugging Face では Like を付けて。
 ```
 
 ModelScope も含める場合は対象に `ModelScope` を足してください。ユーザー管理の信頼できる個人設定に書いておけば以降の依頼でもそのまま使え、毎回の指示は不要です。会話の中だけで伝えた場合は、その会話限りで有効になります。
@@ -66,7 +71,9 @@ MIT ライセンスです。詳細は [LICENSE](LICENSE) を参照してくだ�
 
 ## English
 
-Find the tools and models you asked your AI agent to install. After a successful install, clone, or download, the agent can star the GitHub repository or like the source on Hugging Face or ModelScope. You can also [review past downloads](#reviewing-past-requests) and pick the ones to bookmark.
+**Thank the creators of the tools and models you download, and find their work again later.** When your AI agent finishes an install or download you requested, it can star the GitHub repository or like the project on Hugging Face or ModelScope.
+
+Forgot where you found a tool? Search [your GitHub Stars](https://github.com/stars). You can also [review past downloads](#reviewing-past-requests) and choose which ones to bookmark.
 
 ### Quick example
 
@@ -90,7 +97,9 @@ To install manually, copy [the skill folder](skills/star-on-download) to `.agent
 Installing the skill alone does not grant permission to act on your accounts. Choose the services you want and enable it with a short line like this.
 
 ```text
-Enable star-on-download for GitHub.com and Hugging Face. When an install, clone, or download I directly requested succeeds, Star or Like the repo or page as my personal bookmark.
+Enable star-on-download. After a successful install or download I requested,
+star the GitHub repo or like the Hugging Face project to thank the creator
+and help me find it again.
 ```
 
 Add `ModelScope` if you want it included too. Put this in your own trusted personal settings to reuse it on future requests without repeating yourself. If you only write it in chat, it applies to that conversation only.

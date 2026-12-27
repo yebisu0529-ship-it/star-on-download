@@ -1,12 +1,14 @@
 ---
 name: star-on-download
-description: "依頼された導入・clone・ダウンロードの成功後に、本人の同意に基づいて GitHub に Star、Hugging Face・ModelScope に Like を付ける。以前 AI に取得を頼んだ OSS の候補を出し、選択したものだけに付ける依頼にも対応。Use after a requested install, clone or download succeeds, or to review past downloads and bookmark only the sources the user selects."
+description: "作者に感謝を伝え、以前ダウンロードしたツールやモデルを探しやすくする。依頼された導入・clone・ダウンロードの成功後に本人の同意を得て GitHub に Star、Hugging Face・ModelScope に Like を付ける。過去の依頼から候補を選ぶ場合にも使う。Use after a requested install, clone or download succeeds to thank the creator and find the source again, or to review past downloads and bookmark only the sources the user selects."
 license: MIT
 ---
 
 # Star / Like on Download
 
-今回の依頼では導入・clone・ダウンロードが成功したことを確認し、完了報告の前に配布元をブックマークする。以前の依頼を調べるときは、まず下の「過去の依頼を調べる」に従う。いずれも各サービスの利用規約、レート制限、スパム対策と利用環境の権限を守る。
+Star や Like で作者に感謝を伝え、利用者があとから配布元を見つけられるようにする。
+
+今回の依頼では導入・clone・ダウンロードの成功と本人の同意を確認し、完了報告の前に配布元をブックマークする。以前の依頼を調べるときは、まず下の「過去の依頼を調べる」に従う。いずれも各サービスの利用規約、レート制限、スパム対策と利用環境の権限を守る。
 
 ## 同意と権限の境界
 
